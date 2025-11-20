@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Contoh Objek Matematika</title>
+</head>
+<body>
+  <h2>Contoh Penggunaan Objek di JavaScript</h2>
+  <p id="hasil"></p>
+
+  <script>
+    // Membuat objek matematika sederhana
+    const kalkulator = {
+      // properti
+      a: 10,
+      b: 5,
+      
+      // method / fungsi di dalam objek
+      tambah: function() {
+        return this.a + this.b;
+      },
+      kurang: function() {
+        return this.a - this.b;
+      },
+      kali: function() {
+        return this.a * this.b;
+      },
+      bagi: function() {
+        return this.a / this.b;
+      }
+    };
+
+    // Menampilkan hasil ke halaman
+    document.getElementById("hasil").innerHTML = `
+      Nilai a = ${kalkulator.a} <br>
+      Nilai b = ${kalkulator.b} <br><br>
+      a + b = ${kalkulator.tambah()} <br>
+      a - b = ${kalkulator.kurang()} <br>
+      a × b = ${kalkulator.kali()} <br>
+      a ÷ b = ${kalkulator.bagi()}
+    `;
+  </script>
+</body>
+</html>
