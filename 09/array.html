@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh penggunaan array</title>
+</head>
+<body>
+    <script>
+        // membuat array
+        var buah = ["Sawo", "Apel", "Pisang", "Alpukat", "Leci"];
+
+        document.write(buah); //mengambil array
+        document.write(buah[2]); //mengambil salah satu
+
+        //menggunakan perulangan untuk mengambil array
+        document.write("<h1>Contoh Penggunaan</h1>");
+        document.write("<ol>")
+        for(let i = 0; i < buah.length; i++) {
+            document.write(`<li> ${ buah[i] }</li>`);
+        }
+        document.write("</ol>");
+
+        //menambahkan data ke array
+        buah.push("Jeruk", "Melon");
+        document.write(buah);
+        document.write("<br>");
+
+        // menghapus data dari array
+        delete buah[3]; //menghapus data dari array
+        document.write(buah);
+        document.write("<br>");
+
+        // mengubah isi array
+        buah[2] = "Markisa";
+        document.write(buah);
+    </script>
+</body>
+</html>
